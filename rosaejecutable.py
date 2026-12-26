@@ -1,8 +1,24 @@
 #!/usr/bin/env python3
+# ============================================================
+#  QUE INSTALAR ANTES DE EJECUTAR (con VS Code)
+# ============================================================
+#  1. Python: https://www.python.org/downloads/
+#     En Windows, marcar "Add Python to PATH" al instalar.
+#  2. En VS Code, la extension "Python" (de Microsoft).
+#  3. Abrir la terminal de VS Code (menu Terminal > New Terminal)
+#     y escribir:
+#
+#         python -m pip install numpy pillow opencv-python
+#
+#  4. Ejecutar con el boton de play (arriba a la derecha) o con:
+#
+#         python rosaejecutable.py
+#
+#  La ventana tarda unos segundos en abrirse.
+# ============================================================
 """Rosa digital: una flor 3D hecha solo de caracteres.
 
 Uso:
-    pip install numpy pillow opencv-python
     python rosaejecutable.py                          # abre una ventana y la rosa se arma en vivo
     python rosaejecutable.py --texto "Te quiero"      # la rosa se escribe con tu frase
     python rosaejecutable.py --color 255,190,40       # rosa amarilla
